@@ -1,0 +1,304 @@
+/* Register Page */
+.register-page {
+  min-height: 100vh;
+  padding: 6rem 2rem 2rem;
+  font-family: 'Inter', sans-serif;
+  color: #f8f9fa;
+  position: relative;
+}
+
+/* Background Overlay - Only for background image */
+.background-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+/* Make sure content stays above overlay */
+.register-page .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Register Card - White background, no scroll */
+.register-card {
+  background: #ffffff; /* Changed to white */
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  border: 1px solid rgba(0, 180, 216, 0.2);
+  overflow: hidden;
+  max-width: 700px;
+  margin: 0 auto;
+  /* Removed max-height and overflow-y */
+}
+
+.register-form {
+  padding: 3rem;
+}
+
+/* Update text colors for white background */
+.register-card .form-label {
+  font-weight: 600;
+  color: rgb(15, 95, 207); /* Dark blue for better contrast on white */
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.register-card .form-control {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(26, 35, 126, 0.3); /* Dark blue border */
+  border-radius: 8px;
+  color: #2d3748; /* Dark gray text */
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  height: 50px;
+}
+
+.register-card .form-control::placeholder {
+  color: rgba(45, 55, 72, 0.6); /* Dark gray placeholder */
+}
+
+.register-card .form-control:focus {
+  background: #ffffff;
+  border-color: #1a237e; /* Dark blue */
+  box-shadow: 0 0 0 3px rgba(26, 35, 126, 0.2);
+  color: #2d3748;
+  outline: none;
+}
+
+.register-card .form-check-label {
+  color: #2d3748; /* Dark gray for white background */
+  font-weight: 500;
+}
+
+.register-card .auth-link {
+  text-align: center;
+  color: #666; /* Dark gray for white background */
+  font-weight: 500;
+}
+
+/* Rest of your CSS remains the same */
+/* ----------------- Navbar ----------------- */
+.navbar {
+  padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #00b4d8 !important;
+  transition: color 0.3s ease;
+  margin-left: -5% !important;
+}
+
+.navbar-brand:hover {
+  color: #90e0ef !important;
+}
+
+.nav-link {
+  font-size: 1rem;
+  margin: 0 0.6rem;
+  color: #ddd !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #00b4d8 !important;
+  text-shadow: 0 0 6px rgba(0,180,216,0.6);
+}
+
+.nav-btn {
+  background-color: #082c46;
+  border: none;
+  color: #00b4d8;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.2s ease;
+   margin-left: 1%;
+}
+
+.nav-btn:hover {
+  background-color: #00b4d8;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #04cdfb;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 20px rgba(0, 180, 216, 0.3);
+}
+
+.page-subtitle {
+  color: #90e0ef;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.password-input {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666; /* Dark gray for white background */
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: #1a237e; /* Dark blue */
+  background: rgba(26, 35, 126, 0.1);
+}
+
+.gender-options {
+  display: flex;
+  gap: 2rem;
+  margin-top: 0.5rem;
+}
+
+.form-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}   
+
+.form-check-input[type="radio"] {
+  width: 13px;
+  height: 13px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(26, 35, 126, 0.5);
+  appearance: none; /* remove default styling */
+  margin-top: 1%;
+}
+
+.form-check-input[type="radio"]:checked {
+  border-color: rgb(13 110 250);
+  background-color: rgb(13 110 250);
+  box-shadow: 0 0 0 3px rgba(26, 35, 126, 0.2);
+}
+
+.error-message {
+  color: #ef476f;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  font-weight: 500;
+}
+
+.form-actions {
+  text-align: center;
+  margin: 2rem 0 1rem;
+}
+
+.btn-primary {
+  background-color: #004aad;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  min-width: 200px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #054fee, #1590d2);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 180, 216, 0.4);
+}
+
+.btn-primary:disabled {
+  background: rgba(0, 0, 0, 0.2);
+  color: rgba(255, 255, 255, 0.5);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.auth-link-btn {
+  color: #05347a; /* Dark blue for white background */
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.auth-link-btn:hover {
+  color: #00b4d8;
+  text-decoration: underline;
+}
+
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  padding-top: 1.1rem !important;
+   background-color: #021e39; /* same as header */
+  color: #37b7e1 !important; /* text color */
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2); /* optional subtle top shadow */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .register-page {
+    padding: 5rem 1rem 1rem;
+  }
+  
+  .page-title {
+    font-size: 2rem;
+  }
+  
+  .register-form {
+    padding: 1.5rem;
+  }
+  
+  .gender-options {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .btn-primary {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-page {
+    padding: 4rem 0.5rem 0.5rem;
+  }
+  
+  .register-form {
+    padding: 1rem;
+  }
+  
+  .page-title {
+    font-size: 1.75rem;
+  }
+}

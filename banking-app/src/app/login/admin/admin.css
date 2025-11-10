@@ -1,0 +1,177 @@
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* ----------------- Navbar ----------------- */
+.navbar {
+  padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #00b4d8 !important;
+  transition: color 0.3s ease;
+  margin-left: -5%;
+}
+
+.navbar-brand:hover {
+  color: #90e0ef !important;
+}
+
+.nav-link {
+  font-size: 1rem;
+  margin: 0 0.6rem;
+  color: #ddd !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #00b4d8 !important;
+  text-shadow: 0 0 6px rgba(0,180,216,0.6);
+}
+
+.nav-btn {
+  background-color: #082c46;
+  border: none;
+  color: #00b4d8;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.2s ease;
+  margin-left: 1%;
+}
+
+.nav-btn:hover {
+  background-color: #00b4d8;
+  color: #fff;
+  transform: scale(1.05);
+}
+/* ======================
+   Login Page
+====================== */
+.login-page {
+  min-height: 92.90vh !important;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+}
+
+.position-absolute{
+  width: 100%;
+  height: 93%;
+}
+
+
+/* Ensure card sits above overlay */
+.login-page .card {
+  position: relative;
+  z-index: 1;
+}
+
+.password-input {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666; /* Dark gray for white background */
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: #1a237e; /* Dark blue */
+  background: rgba(26, 35, 126, 0.1);
+}
+
+/* ======================
+   Card Styling
+====================== */
+.card {
+  border-radius: 1rem;
+  border: none;
+  animation: fadeInUp 0.8s ease;
+}
+
+/* Title */
+.form-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+/* ======================
+   Buttons
+====================== */
+.btn-primary {
+  background-color: #0a2438;
+  border-color: #0a2438;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0096c7;
+  border-color: #0096c7;
+  transform: translateY(-2px);
+}
+
+.btn-outline-secondary {
+  border-color: #ced4da;
+  background-color: #fff;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f8f9fa;
+}
+
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  padding-top: 1.1rem !important;
+   background-color: #021e39; /* same as header */
+  color: #37b7e1 !important; /* text color */
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2); /* optional subtle top shadow */
+}
+
+/* ======================
+   Animations
+====================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======================
+   Responsive Tweaks
+====================== */
+@media (max-width: 576px) {
+  .form-title {
+    font-size: 1.5rem;
+  }
+  .card {
+    padding: 1.5rem !important;
+  }
+}

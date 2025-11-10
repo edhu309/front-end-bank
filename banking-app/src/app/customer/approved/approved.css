@@ -1,0 +1,128 @@
+
+.bg{
+  background-color: #052645;
+}
+.top{
+  padding-top: 7rem !important;
+  padding-left: 3%;
+}
+
+
+/* Section Title */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgb(13 202 240);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding-bottom: 0.6rem;
+  margin-bottom: 2rem;
+  display:block;
+}
+
+/* Table Styles */
+.table {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.table thead {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+}
+
+.table tbody tr {
+  transition: background-color 0.25s ease-in-out, transform 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f5ff;
+  transform: scale(1.01);
+}
+
+/* Table Cells */
+.table td, 
+.table th{
+  vertical-align: middle;
+  font-size: 0.95rem;
+  padding: 0.9rem;
+}
+
+/* Badges */
+.badge {
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  border-radius: 2rem;
+  box-shadow: 0 2px 4px rgba(13, 110, 253, 0.1);
+}
+
+/* Email Badge */
+.badge.bg-primary-subtle {
+  background-color: rgba(13, 110, 253, 0.1);
+}
+
+/* Age Badge */
+.badge.bg-info-subtle {
+  background-color: rgba(0, 181, 204, 0.1);
+}
+
+/* No User Message */
+.no-user {
+  min-height: 100vh;
+  background-color: #f4f6f9;
+  flex-direction: column;
+  text-align: center;
+}
+
+.no-user i {
+  color: #dc3545;
+}
+
+.no-user p {
+  color: #dc3545;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar but allow scrolling */
+::-webkit-scrollbar {
+  width: 0;
+  background: transparent;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .approved-card .card-body {
+    padding: 2rem 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .table th, .table td {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 1.3rem;
+  }
+}

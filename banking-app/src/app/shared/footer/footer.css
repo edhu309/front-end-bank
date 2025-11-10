@@ -1,0 +1,7 @@
+.app-footer {
+  background-color: #021e39; /* same as header */
+  color: #ffffff; /* text color */
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2); /* optional subtle top shadow */
+}

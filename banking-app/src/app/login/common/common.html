@@ -1,0 +1,75 @@
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-primary shadow-sm fixed-top" style="background-color: #021e39ef;">
+  <!-- Back and Forward Buttons -->
+    <button class="nav-btn" (click)="goBack()">
+      <i class="bi bi-arrow-left"></i>
+    </button>
+    <button class="nav-btn" (click)="goForward()">
+      <i class="bi bi-arrow-right"></i>
+    </button>
+
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <img src="assets/logo.png" alt="EasyBanking Logo" 
+           class="me-2" style="height:40px; width:auto;">
+      EasyBanking
+    </a>
+
+    <!-- Toggle for mobile -->
+    <button 
+      class="navbar-toggler" 
+      type="button" 
+      data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" 
+      aria-expanded="false" 
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/about" routerLinkActive="active">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/services" routerLinkActive="active">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/contact" routerLinkActive="active">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center text-center text-light position-relative"
+         style="background: url('assets/transfer.jpg') no-repeat center center / cover fixed;">
+
+  <!-- Overlay -->
+  <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+  <!-- Hero Content -->
+  <div class="container position-relative hero-content">
+    <h1 class="mb-3 fw-bold text-info">Welcome to EasyBanking</h1>
+    <p class="lead mb-4 fw-semibold">Choose your role to continue</p>
+
+    <div class="d-grid gap-3 d-md-flex justify-content-center">
+      <a class="btn btn-register fw-semibold px-4 py-2" routerLink="/login/user">
+        <i class="bi bi-person-circle me-2"></i> Register Now
+      </a>
+      <a class="btn btn-dashboard fw-semibold px-4 py-2" routerLink="/login/admin">
+        <i class="bi bi-speedometer2 me-2"></i> Admin Dashboard
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-white text-center py-3">
+  <small>© 2025 EASY BANKING. All Rights Reserved.</small>
+</footer>

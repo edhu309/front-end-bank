@@ -1,0 +1,49 @@
+<div class="edit-page">
+
+  <!-- Page Title -->
+  <div class="">
+    <h2 class="fw-bold font text-info">USER VERIFICATION</h2>
+    <p class="text-info fw-semibold">
+      Review and Approve or Decline User Registrations.
+    </p>
+  </div>
+
+  <!-- Search Input -->
+ <div class="row mb-3 justify-content-start">
+  <div class="col-md-6">
+    <input type="text" class="form-control search-input shadow-sm"
+           placeholder="Search users..."
+           [formControl]="searchControl">
+  </div>
+</div>
+
+
+  <!-- Table Section -->
+  <div class="table-responsive shadow-sm rounded">
+    <table class="table table-hover align-middle bg-white rounded overflow-hidden">
+      <thead class="table-primary text-white">
+        <tr>
+          <th>No.</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>DOB</th>
+          <th>Email</th>
+          <th>Phone Number</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let register of filteredUsers; index as i"
+            (click)="goToEdit(register)" 
+            style="cursor: pointer;" role="button">
+          <td>{{ i + 1 }}</td>
+          <td>{{ register.name }}</td>
+          <td>{{ register.age }}</td>
+          <td>{{ register.dateofbirth }}</td>
+          <td>{{ register.email }}</td>
+          <td>{{ register.phonenumber }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

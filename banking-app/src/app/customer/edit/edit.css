@@ -1,0 +1,95 @@
+/* === USER DETAILS PAGE === */
+.user-details-page {
+  background: linear-gradient(180deg, #021e39 0%, #032f56 100%);
+  min-height: 100vh;
+  padding-top: 7rem !important;
+}
+
+/* Page Title */
+.page-title {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  display: block;
+  
+}
+
+/* Glass-like card */
+.bg-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  max-width: 100%;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.form-control[readonly] {
+  opacity: 0.7;
+}
+
+/* Buttons */
+.btn {
+  min-width: 120px;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Specific Button Styles */
+.btn-outline-warning {
+  border-color: #ffc107;
+  color: #ffc107;
+}
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #021e39;
+}
+
+.btn-success:hover {
+  background-color: #00c853;
+  border-color: #00c853;
+}
+
+.btn-danger:hover {
+  background-color: #ff1744;
+  border-color: #ff1744;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 1.5rem;
+  }
+  .form-wrapper {
+    padding: 2rem 1.5rem;
+  }
+  .btn {
+    width: 100%;
+  }
+}

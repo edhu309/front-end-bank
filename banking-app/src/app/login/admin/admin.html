@@ -1,0 +1,108 @@
+
+<nav class="navbar navbar-expand-lg navbar-primary shadow-sm fixed-top" style="background-color: #021e39ef;">
+  <!-- Back and Forward Buttons -->
+    <button class="nav-btn" (click)="goBack()">
+      <i class="bi bi-arrow-left"></i>
+    </button>
+    <button class="nav-btn" (click)="goForward()">
+      <i class="bi bi-arrow-right"></i>
+    </button>
+  <div class="container">
+    
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <img src="assets/logo.png" alt="EasyBanking Logo" 
+           class="me-2" style="height:40px; width:auto;">
+      EasyBanking
+    </a>
+
+    <!-- Toggle for mobile -->
+    <button 
+      class="navbar-toggler" 
+      type="button" 
+      data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" 
+      aria-expanded="false" 
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/about" routerLinkActive="active">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/services" routerLinkActive="active">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/contact" routerLinkActive="active">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Fullscreen Login Page -->
+<div class="d-flex justify-content-center align-items-center login-page" 
+     style="background: url('assets/cash.jpg') no-repeat center center/cover fixed;">
+ <!-- Overlay -->
+  <div class="position-absolute bg-dark opacity-50"></div>
+
+  <div class="card shadow-lg border-0 rounded-4 p-4 p-md-5 w-100" style="max-width: 420px;">
+    
+    <!-- Title -->
+    <h2 class="text-center mb-3 fw-bold text-primary">Admin Login</h2>
+    <p class="text-center text-muted mb-4">Please sign in to access your dashboard</p>
+
+    <!-- Login Form -->
+    <form [formGroup]="adminloginform" (ngSubmit)="submit()">
+
+      <!-- Username -->
+      <div class="mb-3">
+        <label for="username" class="form-label fw-semibold">USERNAME</label>
+        <input type="text" id="username" class="form-control form-control-lg rounded-3"
+               formControlName="username" placeholder="Enter your username" />
+        <div *ngIf="adminloginform.get('username')?.touched && adminloginform.get('username')?.invalid"
+             class="text-danger small mt-1">Username is required.</div>
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <label for="password" class="form-label fw-semibold">PASSWORD</label>
+       <div class="">
+           <div class="password-input">
+                  <input [type]="showPassword ? 'text' : 'password'" id="password" class="form-control form-control-lg" formControlName="password" placeholder="Enter your password ">
+                  <button type="button" class="password-toggle" tabindex="-1"
+                          (mousedown)="showPassword=true"
+                          (mouseup)="showPassword=false"
+                          (mouseleave)="showPassword=false">
+                    <i class="bi" [ngClass]="showPassword ? 'bi-eye' : 'bi-eye-slash'"></i>
+                  </button>
+                </div>
+        </div>
+        <div *ngIf="adminloginform.get('password')?.touched && adminloginform.get('password')?.invalid"
+             class="text-danger small mt-1">Password is required.</div>
+      </div>
+
+      <!-- Forgot Password -->
+      <div class="d-flex justify-content-end mb-3">
+        <a href="#" class="text-decoration-none small text-primary">Forgot Password?</a>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold rounded-3 shadow-sm" [disabled]="adminloginform.invalid">Sign In</button>
+      
+
+    </form>
+  </div>
+</div>
+<!-- Footer -->
+<footer class="text-white text-center py-3">
+  <small>© 2025 EASY BANKING. All Rights Reserved.</small>
+</footer>
+
+
+

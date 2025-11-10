@@ -1,0 +1,187 @@
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-primary shadow-sm fixed-top" style="background-color: #021e39ef;">
+   <!-- Back and Forward Buttons -->
+    <button class="nav-btn" (click)="goBack()">
+      <i class="bi bi-arrow-left"></i>
+    </button>
+    <button class="nav-btn" (click)="goForward()">
+      <i class="bi bi-arrow-right"></i>
+    </button>
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <img src="assets/logo.png" alt="EasyBanking Logo" 
+           class="me-2" style="height:40px; width:auto;">
+      EasyBanking
+    </a>
+
+    <!-- Toggle for mobile -->
+    <button 
+      class="navbar-toggler" 
+      type="button" 
+      data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" 
+      aria-expanded="false" 
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/about" routerLinkActive="active">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/services" routerLinkActive="active">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/contact" routerLinkActive="active">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="register-page" style="background: url('assets/stockdata.jpg') no-repeat center center / cover fixed;">
+  <div class="background-overlay"></div>
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-8">
+      
+        
+        <!-- Page Header -->
+        <div class="page-header text-center mb-5">
+          <h1 class="page-title">Create Your Account</h1>
+          <p class="page-subtitle">Join EasyBanking and experience premium banking services</p>
+        </div>
+        
+        
+        <!-- Registration Card -->
+        <div class="register-card">
+          <form [formGroup]="registerform" (ngSubmit)="submit()" class="register-form">
+            <div class="row g-4">
+              <!-- Name -->
+              <div class="col-12 col-md-6">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" class="form-control" formControlName="name" placeholder="Enter your full name">
+                <div class="error-message" *ngIf="registerform.get('name')?.invalid && (registerform.get('name')?.dirty || registerform.get('name')?.touched)">
+                  Name is required
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="col-12 col-md-6">
+                <label for="phonenumber" class="form-label">Phone Number</label>
+                <input type="text" id="phonenumber" maxlength="10" pattern="[0-9]{10}"
+                       (input)="onPhoneInput($event)" class="form-control" formControlName="phonenumber" placeholder="10-digit phone number">
+                <div class="error-message" *ngIf="registerform.get('phonenumber')?.invalid && (registerform.get('phonenumber')?.dirty || registerform.get('phonenumber')?.touched)">
+                  Valid 10-digit phone number required
+                </div>
+              </div>
+
+              <!-- Age -->
+              <div class="col-12 col-md-6">
+                <label for="age" class="form-label">Age</label>
+                <input type="number" id="age" min="18" max="65" class="form-control" formControlName="age" placeholder="Age between 18-65">
+                <div class="error-message" *ngIf="registerform.get('age')?.invalid && (registerform.get('age')?.dirty || registerform.get('age')?.touched)"> 
+                  Age must be between 18-65 
+                </div>
+              </div>
+
+              <!-- DOB -->
+              <div class="col-12 col-md-6">
+                <label for="dateofbirth" class="form-label">Date of Birth</label>
+                <input type="date" id="dateofbirth" class="form-control" formControlName="dateofbirth">
+                <div class="error-message" *ngIf="registerform.get('dateofbirth')?.invalid && (registerform.get('dateofbirth')?.dirty || registerform.get('dateofbirth')?.touched)"> 
+                  Date of birth is required 
+                </div>
+              </div>
+
+              <!-- Gender -->
+              <div class="col-12">
+                <label class="form-label">Gender</label>
+                <div class="gender-options">
+                  <div class="form-check">
+                    <input type="radio" id="male" class="form-check-input" formControlName="gender" value="Male">
+                    <label for="male" class="form-check-label">Male</label>
+                  </div>
+                  <div class="form-check">
+                    <input type="radio" id="female" class="form-check-input" formControlName="gender" value="Female">
+                    <label for="female" class="form-check-label">Female</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="col-12">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" formControlName="email" placeholder="your.email@example.com">
+                <div class="error-message" *ngIf="registerform.get('email')?.invalid && (registerform.get('email')?.dirty || registerform.get('email')?.touched)"> 
+                  Valid email address is required 
+                </div>
+              </div>
+
+              <!-- Password -->
+              <div class="col-12 col-md-6">
+                <label for="password" class="form-label">Password</label>
+                <div class="password-input">
+                  <input [type]="showPassword ? 'text' : 'password'" id="password" class="form-control" formControlName="password" placeholder="Create password">
+                  <button type="button" class="password-toggle" tabindex="-1"
+                          (mousedown)="showPassword=true"
+                          (mouseup)="showPassword=false"
+                          (mouseleave)="showPassword=false">
+                    <i class="bi" [ngClass]="showPassword ? 'bi-eye' : 'bi-eye-slash'"></i>
+                  </button>
+                </div>
+                <div class="error-message" *ngIf="registerform.get('password')?.invalid && (registerform.get('password')?.dirty || registerform.get('password')?.touched)"> 
+                  Password must be at least 6 characters 
+                </div>
+              </div>
+
+              <!-- Confirm Password -->
+              <div class="col-12 col-md-6">
+                <label for="confirmpassword" class="form-label">Confirm Password</label>
+                <div class="password-input">
+                  <input [type]="showConfirmPassword ? 'text' : 'password'" id="confirmpassword" class="form-control" formControlName="confirmpassword" placeholder="Confirm your password">
+                  <button type="button" class="password-toggle" tabindex="-1"
+                          (mousedown)="showConfirmPassword=true"
+                          (mouseup)="showConfirmPassword=false"
+                          (mouseleave)="showConfirmPassword=false">
+                    <i class="bi" [ngClass]="showConfirmPassword ? 'bi-eye' : 'bi-eye-slash'"></i>
+                  </button>
+                </div>
+                <div class="error-message" *ngIf="registerform.get('confirmpassword')?.invalid && (registerform.get('confirmpassword')?.dirty || registerform.get('confirmpassword')?.touched)"> 
+                  Passwords must match 
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-actions">
+              <button type="submit" class="btn-primary" [disabled]="registerform.invalid">
+                Create Account
+              </button>
+            </div>
+
+            <!-- Sign In Link -->
+            <div class="auth-link">
+              <span>Already have an account?</span>
+              <a routerLink="/login/sign" class="auth-link-btn">Sign In</a>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="text-center py-3">
+  <small>© 2025 EASY BANKING. All Rights Reserved.</small>
+</footer>
+
+

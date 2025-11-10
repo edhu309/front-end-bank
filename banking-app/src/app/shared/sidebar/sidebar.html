@@ -1,0 +1,46 @@
+<div 
+  [ngClass]="{'sidebar-collapsed': isCollapsed, 'sidebar-expanded': !isCollapsed}" 
+  class="sidebar d-flex flex-column vh-100 shadow-sm">
+
+  <!-- Toggle Button (aligned properly) -->
+  <!-- <button 
+    class="toggle-btn"
+    (click)="toggleSidebar()">
+    {{ isCollapsed ? '☰' : '×' }}
+  </button> -->
+
+  <!-- Sidebar Menu -->
+  <ul class="nav flex-column  mt-5" *ngIf="!isCollapsed">
+    <li class="nav-item">
+      <a 
+        class="nav-link sidebar-heading fw-bold d-flex justify-content-between align-items-center" 
+        role="button" 
+        data-bs-toggle="collapse" 
+        href="#itemSubmenu"
+        (click)="toggleAndPrevent($event)">
+        Actions ▾
+      </a>
+      <ul class="nav flex-column collapse ps-3" id="itemSubmenu">
+        <li class="nav-item">
+          <a routerLink="/customer-layout" routerLinkActive="active-link"
+             [routerLinkActiveOptions]="{ exact: true }"
+             class="mb-2 nav-link sidebar-link">
+            Verify Users
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="customer-layout/approved" routerLinkActive="active-link"
+             class="mb-2 nav-link sidebar-link">
+            Approved
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="customer-layout/transaction" routerLinkActive="active-link"
+             class="mb-2 nav-link sidebar-link">
+            Transactions
+          </a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>

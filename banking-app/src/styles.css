@@ -1,0 +1,21 @@
+/* You can add global styles to this file, and also import other style files */
+.toast-success {
+  background-color: #1a33dc !important; /* Green */
+}
+
+.toast-error {
+  background-color: #dc3545 !important; /* Red */
+}
+
+.toast-warning {
+  background-color: #ffc107 !important; /* Yellow */
+  color: #000 !important;
+}
+
+.toast-center {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: fixed;
+  z-index: 9999;
+}

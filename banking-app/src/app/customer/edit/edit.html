@@ -1,0 +1,77 @@
+<div class="user-details-page container-fluid py-5">
+  <!-- Page Title -->
+  <h1 class="page-title fw-bold text-info">
+    USER DETAILS
+  </h1>
+  <p class="text-info fw-semibold">
+    Review, Verify, or Update User Information
+  </p>
+
+  <div class="form-wrapper mx-auto shadow-lg p-5 rounded-4 bg-glass">
+    <form *ngIf="editForm" [formGroup]="editForm">
+
+      <!-- Row 1 -->
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label text-light">Name</label>
+          <input type="text" class="form-control"
+                 formControlName="name"
+                 [readonly]="!isEditable">
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label text-light">Age</label>
+          <input type="number" class="form-control"
+                 formControlName="age"
+                 [readonly]="!isEditable">
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label text-light">Date of Birth</label>
+          <input type="date" class="form-control"
+                 formControlName="dateofbirth"
+                 [readonly]="!isEditable">
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label text-light">Email</label>
+          <input type="email" class="form-control"
+                 formControlName="email"
+                 [readonly]="!isEditable">
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label text-light">Phone Number</label>
+          <input type="text" class="form-control"
+                 formControlName="phonenumber"
+                 [readonly]="!isEditable">
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="d-flex flex-wrap justify-content-between gap-3 mt-4">
+        <button type="button" class="btn btn-outline-warning flex-fill"
+                (click)="enableEdit()">
+          ✏️ Edit
+        </button>
+
+        <button type="button" class="btn btn-success flex-fill"
+                (click)="acceptUser()">
+          ✔ Accept
+        </button>
+
+        <button type="button" class="btn btn-danger flex-fill"
+                (click)="rejectUser()">
+          ✖ Reject
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
