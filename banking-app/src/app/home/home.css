@@ -65,6 +65,82 @@
   text-shadow: 0 0 6px rgba(0,180,216,0.6);
 }
 
+/* ==================== Scrollable Page Fix ==================== */
+html, body {
+  overflow-y: auto !important; /* allow smooth scroll */
+}
+
+/* ==================== Features Section ==================== */
+.features-section {
+  background: linear-gradient(180deg, #021e39, #031d32);
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+.feature-card:hover {
+  transform: translateY(-8px);
+  background: rgba(0, 180, 216, 0.1);
+}
+
+/* ==================== Carousel Section ==================== */
+.carousel-section {
+  background: radial-gradient(circle at center, #031d32, #021e39);
+  text-align: center;
+}
+.carousel-inner img {
+  max-height: 480px;
+  object-fit: cover;
+  transition: transform 0.8s ease !important;
+}
+.carousel-inner img:hover {
+  transform: scale(1.05);
+}
+.carousel-item {
+  transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+/* ==================== Services Section ==================== */
+.services-section {
+  background: linear-gradient(180deg, #021e39, #04223d);
+}
+.service-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  background: rgba(0, 180, 216, 0.1);
+}
+.service-card i {
+  font-size: 2.2rem;
+}
+.service-card h5 {
+  color: #00b4d8;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* ==================== Responsive ==================== */
+@media (max-width: 768px) {
+  .carousel-inner img {
+    max-height: 300px;
+  }
+  .feature-card, .service-card {
+    padding: 1.5rem;
+  }
+}
+
+
 /* Mobile adjustments */
 @media (max-width: 992px) {
   .nav-btn {
