@@ -10,13 +10,20 @@ body {
   padding: 0.8rem 1rem;
 }
 
+/* Ensure the left group (buttons + brand) stay aligned */
+.navbar .d-flex.align-items-center {
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  margin-left: 0;
+}
+
 .navbar-brand {
   font-size: 1.8rem;
   font-weight: 700;
   letter-spacing: 1px;
   color: #00b4d8 !important;
   transition: color 0.3s ease;
-  margin-left: -5%;
+  
 }
 
 .navbar-brand:hover {
@@ -28,6 +35,7 @@ body {
   margin: 0 0.6rem;
   color: #ddd !important;
   transition: color 0.3s ease;
+   
 }
 
 .nav-link:hover,

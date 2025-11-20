@@ -19,9 +19,7 @@
   font-weight: 700;
   letter-spacing: 1px;
   color: #00b4d8 !important;
-  transition: color 0.3s ease;
-  display: flex;
-  align-items: center;
+  transition: color 0.3s ease; 
   margin-left: 0; /* fixed */
 }
 

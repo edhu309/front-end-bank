@@ -1,6 +1,16 @@
 /* ----------------- Navbar ----------------- */
 .navbar {
   padding: 0.8rem 1rem;
+   display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Ensure the left group (buttons + brand) stay aligned */
+.navbar .d-flex.align-items-center {
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  margin-left: 0;
 }
 
 .navbar-brand {
@@ -9,7 +19,7 @@
   letter-spacing: 1px;
   color: #00b4d8 !important;
   transition: color 0.3s ease;
-  margin-left: -5%;
+
 }
 
 .navbar-brand:hover {
@@ -21,6 +31,7 @@
   margin: 0 0.6rem;
   color: #ddd !important;
   transition: color 0.3s ease;
+  margin-left: 200%;
 }
 
 .nav-link:hover,
@@ -41,8 +52,7 @@
   justify-content: center;
   font-size: 18px;
   transition: all 0.2s ease;
-  margin-left: 1%;
-  
+ 
 }
 
 .nav-btn:hover {
@@ -52,11 +62,12 @@
 }
 /* ---------------- Hero ---------------- */
 .hero {
-  min-height: 92.90vh;
+  min-height: 38.7vh;
 }
 
 .hero-content {
   animation: fadeInUp 1.2s ease forwards;
+  margin-top:5% ;
 }
 
 .hero h1 {
@@ -112,6 +123,42 @@ footer {
   font-size: 0.9rem;
   letter-spacing: 0.5px;
   box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2); /* optional subtle top shadow */
+}
+/* ---------------- Hero Enhancements ---------------- */
+.glow-text {
+  text-shadow: 0 0 15px rgba(0, 180, 216, 0.6), 0 0 30px rgba(0, 180, 216, 0.4);
+}
+
+.floating-icons i {
+  animation: float 3s ease-in-out infinite;
+}
+.floating-icons i:nth-child(2) { animation-delay: 0.3s; }
+.floating-icons i:nth-child(3) { animation-delay: 0.6s; }
+.floating-icons i:nth-child(4) { animation-delay: 0.9s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(-10px); opacity: 0.9; }
+}
+
+/* ---------------- Info Section ---------------- */
+.info-section {
+  background: linear-gradient(180deg, #021e39, #04243f);
+  color: #ddd;
+}
+.info-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  transition: all 0.4s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+.info-card:hover {
+  background: rgba(0, 180, 216, 0.15);
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 180, 216, 0.3);
+}
+.info-card i {
+  text-shadow: 0 0 8px rgba(0, 180, 216, 0.5);
 }
 
  

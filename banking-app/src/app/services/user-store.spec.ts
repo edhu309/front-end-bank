@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { DataStore } from './data-store';
+import { UserStore } from './user-store';
 
-describe('DataStore', () => {
-  let service: DataStore;
+describe('UserStore', () => {
+  let service: UserStore;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(DataStore);
+    service = TestBed.inject(UserStore);
   });
 
   it('should be created', () => {
