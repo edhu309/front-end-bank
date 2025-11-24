@@ -64,7 +64,7 @@ export class Admin {
         // Redirect after short delay
         setTimeout(() => {
           this.router.navigate(['/customer-layout']);
-        }, 1500);
+        },);
 
       } else {
         Swal.fire({

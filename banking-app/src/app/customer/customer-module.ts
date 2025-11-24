@@ -6,6 +6,8 @@ import { Transaction } from './transaction/transaction';
 import { Edit } from './edit/edit';
 import { Verify } from './verify/verify';
 import { Approved } from './approved/approved';
+import { Rejected } from './rejected/rejected';
+
 
 
 
@@ -15,7 +17,7 @@ import { Approved } from './approved/approved';
     Approved,
     Transaction,
     Edit,
-    
+    Rejected  
   ],
   imports: [
     CommonModule,

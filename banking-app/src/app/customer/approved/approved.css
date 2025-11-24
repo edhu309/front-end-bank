@@ -104,6 +104,60 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+/* Trash Button */
+.trash-btn {
+  background-color: #dc3545;
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+  box-shadow: 0px 3px 8px rgba(220, 53, 69, 0.4);
+}
+
+.trash-btn:hover {
+  background-color: #b02a37;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0px 5px 15px rgba(220, 53, 69, 0.6);
+}
+
+.trash-btn i {
+  font-size: 1.2rem;
+}
+
+/* Trash button with count */
+.trash-btn {
+  position: relative;
+  background-color: #dc3545;
+  border: none;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease;
+  box-shadow: 0 3px 8px rgba(220,53,69,0.25);
+}
+.trash-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(220,53,69,0.35); }
+
+.trash-btn .badge-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: gold;
+  color: #052645;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+/* Small spacing for action buttons */
+.table .btn { min-width: 72px; }
+
 
 /* Responsive Adjustments */
 @media (max-width: 992px) {

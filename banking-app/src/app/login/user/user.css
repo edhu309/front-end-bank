@@ -43,7 +43,7 @@
 /* Update text colors for white background */
 .register-card .form-label {
   font-weight: 600;
-  color: rgb(15, 95, 207); /* Dark blue for better contrast on white */
+  color: #021e39ef;
   margin-bottom: 0.5rem;
   font-size: 0.95rem;
 }

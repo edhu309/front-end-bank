@@ -21,7 +21,7 @@ export class Edit {
 
   ngOnInit() {
     debugger
-    this.editdata = this.dataservice.getEditUser();
+      this.editdata = this.dataservice.getEditUser() || history.state?.editUser || null;
     
     
      
@@ -43,7 +43,7 @@ acceptUser() {
     // Take updated values from form
     const updatedUser = { ...this.editdata, ...this.editForm.value };
     // Send updated user to approved list
-    this.dataservice.setApprovedUser(updatedUser);
+    this.dataservice.approveUser(updatedUser);
     // Reset edit state
     
     this.editForm.reset();
@@ -56,7 +56,7 @@ acceptUser() {
 
 rejectUser() {
   if (this.editdata) {
-    this.dataservice.setrejectUser(this.editdata);
+    this.dataservice.rejectUser(this.editdata);
     this.editForm.reset();
     this.editdata = null;
     this.isEditable = false;

@@ -90,17 +90,42 @@ html, body {
 .carousel-section {
   background: radial-gradient(circle at center, #031d32, #021e39);
   text-align: center;
+  
 }
 .carousel-inner img {
   max-height: 480px;
   object-fit: cover;
   transition: transform 0.8s ease !important;
+  
 }
 .carousel-inner img:hover {
   transform: scale(1.05);
 }
 .carousel-item {
   transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+.carousel-caption {
+  /* Override Bootstrap's default positioning */
+  top: 35%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7); /* Add shadow for better readability */
+}
+
+/* Overlay for darkening the image */
+.carousel-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.708); /* Adjust opacity as needed */
+  border-radius: 1rem; /* Match image's rounded corners */
 }
 
 /* ==================== Services Section ==================== */

@@ -11,6 +11,7 @@ import { Footer } from './shared/footer/footer';
 import { Sidebar } from './shared/sidebar/sidebar';
 import { ToastrModule } from 'ngx-toastr';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { RouterModule } from '@angular/router';
 
 
 @NgModule({
@@ -20,9 +21,11 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
     Layout,
     Header,
     Footer,
-    Sidebar, 
+    Sidebar,
+  
   ],
   imports: [
+    RouterModule,
     BrowserModule,
     AppRoutingModule,
     ReactiveFormsModule,

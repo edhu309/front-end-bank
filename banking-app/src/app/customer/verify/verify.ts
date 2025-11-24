@@ -19,34 +19,31 @@ export class Verify {
      verifyUsers: any[] = [];
       filteredUsers: any[] = [];
   searchControl = new FormControl('');
+  pendingUsers: any;
   
 
 
   constructor(private router: Router, private dataservice: Data,) { }
 
-  ngOnInit() {
-    debugger
-    this.user = this.dataservice.getUser();
-    this.filteredUsers = [...this.user];
-    console.log(this.user);
-   
-   this.searchControl.valueChanges.subscribe(searchText => {
-    const text = searchText ? searchText.toLowerCase() : '';
-    this.filteredUsers = this.user.filter((u : any) =>
+ ngOnInit() {
+  this.pendingUsers = this.dataservice.getPendingUsers();
+  this.filteredUsers = [...this.pendingUsers];
+
+  this.searchControl.valueChanges.subscribe(searchText => {
+    const text = (searchText || '').toLowerCase();
+    this.filteredUsers = this.pendingUsers.filter((u: any) =>
       u.name.toLowerCase().includes(text) ||
       u.email.toLowerCase().includes(text) ||
-      u.phonenumber.toLowerCase().includes(text)
+      (u.phonenumber || '').toLowerCase().includes(text)
     );
   });
+}
 
-  }
 
   goToEdit(user: any) {
-    debugger
+  debugger
   this.router.navigate(['/customer-layout/edit']);
-
   this.dataservice.setEditUser(user);
- 
 }
 }
 
